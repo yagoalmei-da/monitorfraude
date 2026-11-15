@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Monitor de Fraudes — 2026-11-01</title>
+<title>Monitor de Fraudes — 2026-11-15</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f3f4f6;color:#111827;font-size:14px}
@@ -74,13 +74,13 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
     </div>
   </div>
   <div class="header-right">
-    <span class="last">Última varredura: 2026-11-01 16:30 UTC</span>
+    <span class="last">Última varredura: 2026-11-15 16:41 UTC</span>
     <button class="btn-run" onclick="alert('Varredura automática nos dias 1 e 15 via GitHub Actions.')">▶ Executar agora</button>
   </div>
 </div>
 
 <div class="stats">
-  <div class="stat-card red"><div class="value">6</div><div class="label">Suspeitos</div></div>
+  <div class="stat-card red"><div class="value">1</div><div class="label">Suspeitos</div></div>
   <div class="stat-card orange"><div class="value">0</div><div class="label">Alto Risco</div></div>
   <div class="stat-card green"><div class="value">0</div><div class="label">Safelist (filtrados)</div></div>
   <div class="stat-card blue"><div class="value">18</div><div class="label">Anunciantes únicos</div></div>
@@ -89,7 +89,7 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
 
 <div class="tabs-wrap">
   <div class="tabs">
-    <div class="tab active" onclick="switchTab(0)">⚠️ Suspeitos (6)</div>
+    <div class="tab active" onclick="switchTab(0)">⚠️ Suspeitos (1)</div>
     <div class="tab" onclick="switchTab(1)">📊 Todos os Anunciantes (18)</div>
     <div class="tab" onclick="switchTab(2)">🔍 Queries (16)</div>
     <div class="tab" onclick="switchTab(3)">✅ Safelist (47)</div>
@@ -108,10 +108,7 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
       <div class="filters">
         <input class="filter-input" id="s-search" type="text" placeholder="Filtrar..." oninput="filterTable('suspectTable','s-search','s-uf','s-risco')">
         <select class="filter-select" id="s-uf" onchange="filterTable('suspectTable','s-search','s-uf','s-risco')">
-          <option value="">Todas as UFs</option><option>BA</option>
-<option>PR</option>
-<option>RJ</option>
-<option>SP</option>
+          <option value="">Todas as UFs</option><option>SP</option>
         </select>
         <select class="filter-select" id="s-risco" onchange="filterTable('suspectTable','s-search','s-uf','s-risco')">
           <option value="">Todos os riscos</option>
@@ -124,59 +121,14 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
         <th>Domínio</th><th>UF</th><th>Risco</th><th>Termo</th><th>Motivo</th><th>Enc.</th><th></th>
       </tr></thead>
       <tbody>
-        <tr data-uf="BA" data-risco="MEDIO">
-          <td><a href="https://gringo.com.vc/" target="_blank" class="link">gringo.com.vc</a></td>
-          <td><span class="chip">BA</span></td>
-          <td><span class="badge badge-medio">MEDIO</span></td>
-          <td><span class="chip-query">pagar licenciamento</span></td>
-          <td class="col-motivo">Marca 'gringo' usada como subdomínio de site terceiro</td>
-          <td class="col-date">11-01</td>
-          <td><button class="btn-safe" onclick="addToSafelist(this,'gringo.com.vc')">+ Safelist</button></td>
-        </tr>
         <tr data-uf="SP" data-risco="BAIXO">
-          <td><a href="https://www.google.com.br/goto?gsessionid=NrjVLCapUFUgIOSbQqXHxbLCOhHE3I4nYwZOSeBHUXsI4I0cfiQVAQ&url=CAESYAHrOzAVxea3a0NDm4IJVVppA3fDdFL1Bx1-YM8cjgxGbVVKQTbjmVQ-tHmIgQy-ruB5Jd5wFBN79XjWIUcWkjw-g3NBE4Abv3NGV2NwUsh40MJp29QJpAzkF81V9OHAVQ" target="_blank" class="link">google.com.br</a></td>
+          <td><a href="https://www.google.com.br/goto?gsessionid=tXHM6kp2jhwkORhWvoocXPBgdXNYVa0szHB5OfVEUimT0kNIG28s6w&url=CAESYgHEIkXXXQWDy0teraz4vlj0moaCtlGWHRz79rlHPy04jZcelF8ks9QrmP3ZFH3S14ED6J-TvqFu2u1SprgwSpmJZPTqTiT0FnfIVPSpOmt3Zp2PGUNKa8YjTs1zIklRoGnH" target="_blank" class="link">google.com.br</a></td>
           <td><span class="chip">SP</span></td>
           <td><span class="badge badge-baixo">BAIXO</span></td>
           <td><span class="chip-query">parcelar multa</span></td>
           <td class="col-motivo">Fora da safelist, sem flags específicas</td>
-          <td class="col-date">11-01</td>
+          <td class="col-date">11-15</td>
           <td><button class="btn-safe" onclick="addToSafelist(this,'google.com.br')">+ Safelist</button></td>
-        </tr>
-        <tr data-uf="RJ" data-risco="BAIXO">
-          <td><a href="https://www.usezapay.com.br/divida-ativa" target="_blank" class="link">usezapay.com.br</a></td>
-          <td><span class="chip">RJ</span></td>
-          <td><span class="badge badge-baixo">BAIXO</span></td>
-          <td><span class="chip-query">parcelar debitos</span></td>
-          <td class="col-motivo">Fora da safelist, sem flags específicas</td>
-          <td class="col-date">11-01</td>
-          <td><button class="btn-safe" onclick="addToSafelist(this,'usezapay.com.br')">+ Safelist</button></td>
-        </tr>
-        <tr data-uf="PR" data-risco="BAIXO">
-          <td><a href="https://www.acordocerto.com.br/" target="_blank" class="link">acordocerto.com.br</a></td>
-          <td><span class="chip">PR</span></td>
-          <td><span class="badge badge-baixo">BAIXO</span></td>
-          <td><span class="chip-query">parcelar debitos</span></td>
-          <td class="col-motivo">Fora da safelist, sem flags específicas</td>
-          <td class="col-date">11-01</td>
-          <td><button class="btn-safe" onclick="addToSafelist(this,'acordocerto.com.br')">+ Safelist</button></td>
-        </tr>
-        <tr data-uf="SP" data-risco="BAIXO">
-          <td><a href="https://www.despachantedok.com.br/licenciamento-online/licenciamento-2026" target="_blank" class="link">despachantedok.com.br</a></td>
-          <td><span class="chip">SP</span></td>
-          <td><span class="badge badge-baixo">BAIXO</span></td>
-          <td><span class="chip-query">pagar licenciamento</span></td>
-          <td class="col-motivo">Fora da safelist, sem flags específicas</td>
-          <td class="col-date">11-01</td>
-          <td><button class="btn-safe" onclick="addToSafelist(this,'despachantedok.com.br')">+ Safelist</button></td>
-        </tr>
-        <tr data-uf="RJ" data-risco="BAIXO">
-          <td><a href="https://online.prontopaguei.com/" target="_blank" class="link">online.prontopaguei.com</a></td>
-          <td><span class="chip">RJ</span></td>
-          <td><span class="badge badge-baixo">BAIXO</span></td>
-          <td><span class="chip-query">pagar multa</span></td>
-          <td class="col-motivo">Fora da safelist, sem flags específicas</td>
-          <td class="col-date">11-01</td>
-          <td><button class="btn-safe" onclick="addToSafelist(this,'online.prontopaguei.com')">+ Safelist</button></td>
         </tr></tbody>
     </table>
   </div>
@@ -204,13 +156,13 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
       <tbody>
         <tr data-safelisted="false">
           <td><a href="https://google.com.br" target="_blank" class="link">google.com.br</a></td>
-          <td class="col-center"><strong>244</strong></td>
+          <td class="col-center"><strong>332</strong></td>
           <td><span class="status-suspect">⚠️ Suspeito</span></td>
           <td><span class="badge badge-baixo">BAIXO</span></td>
           <td><span class="chip">BA</span> <span class="chip">GO</span> <span class="chip">MG</span> <span class="chip">PR</span> <span class="chip">RJ</span> <span class="chip">RS</span> <span class="chip">SC</span> <span class="chip">SP</span></td>
           <td class="col-terms">pagar licenciamento, pagar multa, parcelar debitos, parcelar multa</td>
           <td class="col-date">06-17</td>
-          <td class="col-date">11-01</td>
+          <td class="col-date">11-15</td>
         </tr>
         <tr data-safelisted="false">
           <td><a href="https://usezapay.com.br" target="_blank" class="link">usezapay.com.br</a></td>
@@ -397,7 +349,7 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
           <td><span class="chip-query">parcelar multa</span></td>
           <td><span class="chip">SP</span></td>
           <td class="col-motivo" style="color:#6b7280">São Paulo, São Paulo, Brazil</td>
-          <td class="col-center">12</td>
+          <td class="col-center">10</td>
         </tr>
         <tr>
           <td><span class="chip-query">parcelar multa</span></td>
@@ -409,25 +361,25 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
           <td><span class="chip-query">parcelar multa</span></td>
           <td><span class="chip">RS</span></td>
           <td class="col-motivo" style="color:#6b7280">Porto Alegre, Rio Grande do Sul, Brazil</td>
-          <td class="col-center">12</td>
+          <td class="col-center">0</td>
         </tr>
         <tr>
           <td><span class="chip-query">parcelar multa</span></td>
           <td><span class="chip">BA</span></td>
           <td class="col-motivo" style="color:#6b7280">Salvador, Bahia, Brazil</td>
-          <td class="col-center">8</td>
+          <td class="col-center">10</td>
         </tr>
         <tr>
           <td><span class="chip-query">parcelar debitos</span></td>
           <td><span class="chip">RJ</span></td>
           <td class="col-motivo" style="color:#6b7280">Rio de Janeiro, Rio de Janeiro, Brazil</td>
-          <td class="col-center">12</td>
+          <td class="col-center">0</td>
         </tr>
         <tr>
           <td><span class="chip-query">parcelar debitos</span></td>
           <td><span class="chip">SC</span></td>
           <td class="col-motivo" style="color:#6b7280">Florianópolis, Santa Catarina, Brazil</td>
-          <td class="col-center">8</td>
+          <td class="col-center">12</td>
         </tr>
         <tr>
           <td><span class="chip-query">parcelar debitos</span></td>
@@ -439,25 +391,25 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
           <td><span class="chip-query">parcelar debitos</span></td>
           <td><span class="chip">GO</span></td>
           <td class="col-motivo" style="color:#6b7280">Goiânia, Goiás, Brazil</td>
-          <td class="col-center">12</td>
+          <td class="col-center">10</td>
         </tr>
         <tr>
           <td><span class="chip-query">pagar licenciamento</span></td>
           <td><span class="chip">SP</span></td>
           <td class="col-motivo" style="color:#6b7280">São Paulo, São Paulo, Brazil</td>
-          <td class="col-center">6</td>
+          <td class="col-center">0</td>
         </tr>
         <tr>
           <td><span class="chip-query">pagar licenciamento</span></td>
           <td><span class="chip">MG</span></td>
           <td class="col-motivo" style="color:#6b7280">Belo Horizonte, Minas Gerais, Brazil</td>
-          <td class="col-center">4</td>
+          <td class="col-center">0</td>
         </tr>
         <tr>
           <td><span class="chip-query">pagar licenciamento</span></td>
           <td><span class="chip">RS</span></td>
           <td class="col-motivo" style="color:#6b7280">Porto Alegre, Rio Grande do Sul, Brazil</td>
-          <td class="col-center">8</td>
+          <td class="col-center">10</td>
         </tr>
         <tr>
           <td><span class="chip-query">pagar licenciamento</span></td>
@@ -469,7 +421,7 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
           <td><span class="chip-query">pagar multa</span></td>
           <td><span class="chip">RJ</span></td>
           <td class="col-motivo" style="color:#6b7280">Rio de Janeiro, Rio de Janeiro, Brazil</td>
-          <td class="col-center">4</td>
+          <td class="col-center">0</td>
         </tr>
         <tr>
           <td><span class="chip-query">pagar multa</span></td>
@@ -481,13 +433,13 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
           <td><span class="chip-query">pagar multa</span></td>
           <td><span class="chip">PR</span></td>
           <td class="col-motivo" style="color:#6b7280">Curitiba, Paraná, Brazil</td>
-          <td class="col-center">8</td>
+          <td class="col-center">0</td>
         </tr>
         <tr>
           <td><span class="chip-query">pagar multa</span></td>
           <td><span class="chip">GO</span></td>
           <td class="col-motivo" style="color:#6b7280">Goiânia, Goiás, Brazil</td>
-          <td class="col-center">12</td>
+          <td class="col-center">4</td>
         </tr></tbody>
     </table>
   </div>
@@ -702,6 +654,11 @@ footer{text-align:center;padding:20px;color:#9ca3af;font-size:12px}
         <span class="date">11-01</span>
         <div class="bar-wrap"><div class="bar" style="width:82%"></div></div>
         <span class="count">138</span>
+      </div>
+      <div class="bar-row">
+        <span class="date">11-15</span>
+        <div class="bar-wrap"><div class="bar" style="width:52%"></div></div>
+        <span class="count">88</span>
       </div></div>
   </div>
 </div>
