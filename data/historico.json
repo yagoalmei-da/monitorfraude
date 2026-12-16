@@ -3559,8 +3559,8 @@
   },
   "google.com.br": {
     "primeira_vez": "2026-06-17",
-    "ultima_vez": "2026-12-02",
-    "ocorrencias": 396,
+    "ultima_vez": "2026-12-16",
+    "ocorrencias": 464,
     "safelisted": false,
     "risco": "BAIXO",
     "aparicoes": [
@@ -5543,6 +5543,346 @@
         "data": "2026-12-02",
         "termo": "pagar multa",
         "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "RS"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "RS"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "RS"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "RS"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "PR"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
+      },
+      {
+        "data": "2026-12-16",
+        "termo": "pagar multa",
+        "uf": "GO"
       }
     ]
   },
