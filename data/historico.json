@@ -3559,8 +3559,8 @@
   },
   "google.com.br": {
     "primeira_vez": "2026-06-17",
-    "ultima_vez": "2026-12-16",
-    "ocorrencias": 464,
+    "ultima_vez": "2027-01-01",
+    "ocorrencias": 500,
     "safelisted": false,
     "risco": "BAIXO",
     "aparicoes": [
@@ -5883,6 +5883,186 @@
         "data": "2026-12-16",
         "termo": "pagar multa",
         "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar multa",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "parcelar debitos",
+        "uf": "GO"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "SP"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar licenciamento",
+        "uf": "BA"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar multa",
+        "uf": "SC"
+      },
+      {
+        "data": "2027-01-01",
+        "termo": "pagar multa",
+        "uf": "SC"
       }
     ]
   },
